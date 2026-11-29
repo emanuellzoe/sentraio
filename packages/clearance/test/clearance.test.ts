@@ -162,7 +162,7 @@ test('look-alikes', () => {
   assert.equal(findLookalike('shop-payments.testnet', trusted), undefined, 'exact match is fine');
   assert.equal(findLookalike('shop-paymants.testnet', trusted), 'shop-payments.testnet');
   assert.equal(findLookalike('shop_payments.testnet', trusted), 'shop-payments.testnet');
-  assert.equal(findLookalike('shop-pаyments.testnet', trusted), 'shop-payments.testnet', 'cyrillic а');
+  assert.equal(findLookalike('shop-pаyments.testnet', trusted), 'shop-payments.testnet', 'cyrillic а');  // aeppo: ignore[SRC002] deliberate homoglyph
   assert.equal(findLookalike('a1b2c3d4' + 'f'.repeat(48) + 'e5f6a7b8', trusted), trusted[1], 'implicit poisoning');
   assert.equal(findLookalike('coffee.testnet', trusted), undefined);
   assert.equal(skeleton('Sh0p-PayMents'), 'shoppayments');
