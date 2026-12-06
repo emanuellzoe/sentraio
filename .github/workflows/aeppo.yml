@@ -19,7 +19,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Scan with aeppo
-        uses: emanuellzoe/aeppo@721d769eb0f0c90760018bf6fd890b63ee84c164 # v0.15.0
+        uses: emanuellzoe/aeppo@5cdff8d8c594d43fd9bd8142d414c3ec01f5123c # v0.16.0
         with:
           format: sarif
           output-file: aeppo.sarif
