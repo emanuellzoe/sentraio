@@ -14,7 +14,7 @@
     "@sentraio/guard": "workspace:*",
     "@sentraio/clearance": "workspace:*",
     "near-api-js": "7.4.0",
-    "next": "16.4.3",
+    "next": "16.4.5",
     "react": "19.3.0",
     "react-dom": "19.3.0"
   },
