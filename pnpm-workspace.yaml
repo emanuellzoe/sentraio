@@ -11,3 +11,7 @@ allowBuilds:
   secp256k1: false
   sharp: false
   unrs-resolver: false
+
+# near-sandbox pins tar 6, which has known path-traversal advisories (fixed in tar 8); its postinstall is off, so tar is not used at install time.
+overrides:
+  near-sandbox>tar: ^8.0.2
